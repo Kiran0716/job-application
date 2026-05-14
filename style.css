@@ -1,0 +1,76 @@
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+body{
+	background-color: silver ;
+}
+.container{
+	max-width: 1000px;
+	margin: 0 auto;
+}
+.apply_box {
+	max-width: 600px;
+	padding: 60px;
+	background-color: ghostwhite;
+	margin: 0 auto;
+	margin-top: 90px;
+	box-shadow: 10px 8px 10px ;
+	border-radius: 8px;
+
+}
+.form_container{
+	margin-top: 20px;
+	display: grid;
+	grid-template-columns: repeat(auto-fit ,minmax(200px, 1fr));
+	gap: 20px;
+}
+.form_control {
+	display: flex;
+	flex-direction: column;
+
+}
+label {
+	font-size: 16px;
+	margin-bottom: 5px;
+}
+input,select,textarea{
+	padding: 5px 10px;
+	border: 1px solic gray;
+	border-radius: 4px;
+	font-size: 15px;
+}
+
+.button_container{
+	display: flex;
+	justify-content: flex-end;
+	margin-top: 20px;
+}
+button {
+	background-color: red;
+	border: transparent solid 2px;
+	padding: 5px 10px;
+	color: whitesmoke;
+	border-radius: 8px;
+	transition: 0.4 ease-in;
+}
+button:hover{
+	background-color: gray;
+	border: 2px solid red;
+	color: black;
+	transition: 0.3 ease-out;
+	cursor: pointer;
+}
+.textarea_control{
+	grid-column: 1 /span 2;
+
+}
+.textarea_control textarea{
+	width: 100%;
+}
+@media (max-width: 460px) {
+  .textarea_control {
+    grid-column: 1 / span 1;
+  }
+}
